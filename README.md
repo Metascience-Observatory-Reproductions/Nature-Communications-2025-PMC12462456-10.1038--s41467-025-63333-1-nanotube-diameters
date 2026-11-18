@@ -100,7 +100,7 @@ The largest difference over the 78 reproduced cells is 0.05 nm, half the printed
 
 - **"90 nm" cells M5 (93.3) and M6 (91.7).** The generated values are 92.29 and 92.71, so the published values are +1.01 and -1.01 away. Their sum is unchanged to 0.003 and the three other 90 nm cells reproduce. Possible explanations, none checked: a later manual edit of two entries, or a different version of the data.
 - **The caption's mean 54.5, median 51.8 and the text's "≈51 nm".** None equals the sheet's statistics (54.04, 51.70). Only the SD of the Counts-table alone (15.40) matches a caption number. The figure's data source is not established.
-- **Other sheets.** Fig.S12 was screened (`screen/out`) with no hit. The original screen of the whole workbook (`screen/original_screen_run_meta.json`) reported only the three columns "40 nm", "50 nm" and "60 nm" of this sheet; the other five columns were found here by continuing the same stream.
+- **Other sheets.** Fig.S12 was screened (`screen/out`) with no hit. The original screen of the whole workbook (the screen's run record) reported only the three columns "40 nm", "50 nm" and "60 nm" of this sheet; the other five columns were found here by continuing the same stream.
 - **Where the values came from.** The sheet is given as the source of the Fig. 3c violin plot, but how the diameters were obtained is not stated.
 
 ## Open checks
