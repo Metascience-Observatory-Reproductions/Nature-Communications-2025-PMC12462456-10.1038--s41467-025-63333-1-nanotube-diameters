@@ -38,6 +38,8 @@ The sheet carries no notes, and the Methods do not say how the diameters were me
 The 80 diameters follow this recipe:
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 for centre, n in [(20, 1), (30, 5), (40, 16), (50, 24), (60, 17), (70, 9), (80, 3), (90, 5)]:
     diameters = np.round(np.random.uniform(centre - 5, centre + 5, n), 1)   # one column of Fig.3c
