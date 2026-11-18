@@ -13,6 +13,10 @@ sulfurization of MoO2 nanowires." *Nature Communications* 2025; 16: 8394, publis
 [doi:10.1038/s41467-025-63333-1](https://doi.org/10.1038/s41467-025-63333-1) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12462456).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Sheet **Fig.3c** of the Source Data workbook (`41467_2025_63333_MOESM4_ESM.xlsx`, the sheet is headed
@@ -188,7 +192,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "The authors gratefully acknowledge financial support from the National Natural Science Foundation of China (62288102, 62371397, 62304182, and 62471396), the Fundamental Research Funds for the Central Universities, and the Open Test Funding Project from the Analytical & Testing Center of Northwestern Polytechnical University (2023T008). Y.W. acknowledges the Facility for analysis, characterization, testing, and simulation (FACTS), Nanyang Technological University, Singapore, for the use of their electron microscopy facilities. Z.L. acknowledges the support from the National Research Foundation, Singapore, under its Competitive Research Programme (CRP) (NRF-CRP22-2019-0007). This research is supported by A*STAR under its AME IRG Grant (Project No. A2083c0052), supported from the Singapore Ministry of Education under its Academic Research Fund Tier 2 (T2EP50223-0008) and Tier 3 Programme “Geometrical Quantum Materials” (MOE2018-T3-1-002), and its Research Centre of Excellence award to the Institute for Functional Intelligent Materials (Project No. EDUNC-33-18-279-V12)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
